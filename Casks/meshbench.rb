@@ -1,6 +1,6 @@
 cask "meshbench" do
-  version "0.4.1"
-  sha256 "82f32892225b45803e0713f095ac8eabe6e2b2ec0b9b7032e46b33ee898e751c"
+  version "0.5.0"
+  sha256 "471a8d4a1b4566ba9eef6a1bf3b081fd59bd0b5566dd98b3dd876412af3f42a9"
 
   url "https://github.com/MeshBench/meshbench/releases/latest/download/MeshBench-arm64-compact.dmg",
       verified: "github.com/MeshBench/meshbench/"
